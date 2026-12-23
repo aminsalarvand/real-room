@@ -1,0 +1,7 @@
+html,body{margin:0;height:100%;overflow:hidden;background:#140d0a;color:#f3e6cc;font-family:Georgia,'Times New Roman',serif}
+main{position:fixed;inset:0;touch-action:none;user-select:none}
+.panel{position:absolute;left:50%;bottom:max(24px,env(safe-area-inset-bottom));transform:translateX(-50%);text-align:center;width:min(92vw,600px);pointer-events:none}
+.panel h1{font-weight:400;font-size:2rem;margin:0 0 8px}
+.panel p{margin:0 0 12px;text-shadow:0 1px 6px #000}
+button{pointer-events:auto;font:inherit;background:#c9a45c;color:#140d0a;border:0;padding:12px 24px;border-radius:2px;cursor:pointer}
+button:focus-visible{outline:2px solid #fff;outline-offset:3px}
